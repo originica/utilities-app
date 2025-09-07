@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">UtilitiesApp</string>
+    <string name="upload_image">Upload Image</string>
+    <string name="uploaded_image">Uploaded image</string>
+</resources>
